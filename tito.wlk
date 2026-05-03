@@ -14,5 +14,20 @@ object tito {
     sustanciaActual = bebida
     dosisConsumida = cantidad
   }
+
+  method licuadoFrutas(cantidad, bebida) {
+    sustanciaActual = bebida
+    dosisConsumida = cantidad
+  }
+
+  method aguaSaborizada(cantidad, bebida) {
+    sustanciaActual = bebida
+    dosisConsumida = cantidad
+  }
+
+  method coctel(cantidad, bebida) {
+    sustanciaActual = bebida
+    dosisConsumida = cantidad
+  }
   
 }
